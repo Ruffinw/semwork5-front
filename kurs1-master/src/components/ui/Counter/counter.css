@@ -1,0 +1,45 @@
+.ui-counter {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #B0B0B0;
+    padding: 10px;
+}
+
+.ui-counter__header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.ui-counter__description{
+    font-size: 14px;
+    font-weight: 400;
+    color: #6A6A6A;
+}
+
+.ui-counter__add-btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.ui-counter__btn-img--disabled {
+    filter: invert(99%) sepia(6%) saturate(121%) hue-rotate(195deg) brightness(116%) contrast(84%);
+}
+
+.ui-counter__btn-img {
+    filter: invert(81%) sepia(0%) saturate(0%) hue-rotate(3deg) brightness(89%) contrast(87%);
+}
+
+.ui-counter__btn {
+    border-radius: 50%;
+    border: 1px #EBEBEB solid;
+    /*#B0B0B0 / EBEBEB*/
+    padding: 10px;
+    cursor: pointer;
+}

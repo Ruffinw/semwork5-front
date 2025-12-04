@@ -1,0 +1,29 @@
+.transactions-content {
+    padding: 20px;
+}
+
+.transactions-content__switch {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+}
+
+.transactions-content__switch-item {
+    padding: 10px 20px;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+}
+
+.transactions-content__switch-item:hover {
+    color: #007bff;
+}
+
+.transactions-content__switch-item--active {
+    color: #007bff;
+    border-bottom-color: #007bff;
+    font-weight: bold;
+}
+

@@ -1,0 +1,28 @@
+.properties-list {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.properties-list__header {
+    margin-bottom: 20px;
+    padding: 15px 0;
+}
+
+.properties-list__count {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.properties-list__loading,
+.properties-list__empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+}
+

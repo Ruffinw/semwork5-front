@@ -1,0 +1,38 @@
+.hotels-choose__guests {
+    padding: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.hotels-choose__guests-img {
+    rotate: 180deg;
+}
+
+.hotels-choose__guests-img--active {
+    rotate: 0deg;
+}
+
+.hotels-choose__guests-wrapper {
+    position: relative;
+}
+
+.hotels-choose__guests-content {
+    position: absolute;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 6px, rgba(0, 0, 0, 0.07) 0px 0px 0px 1px;
+    padding: 16px;
+    border-radius: 4px;
+    background: rgb(255, 255, 255);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.hotels-choose__guests-desc {
+    font-size: 12px;
+    font-weight: 400;
+}

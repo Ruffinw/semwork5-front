@@ -1,0 +1,19 @@
+.properties-manage-booked-modal {
+    padding: 20px;
+}
+
+.properties-manage-booked-modal__section {
+    margin-bottom: 25px;
+}
+
+.properties-manage-booked-modal__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.properties-manage-booked-modal__item {
+    margin-bottom: 10px;
+    color: #333;
+}
+

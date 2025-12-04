@@ -1,0 +1,22 @@
+.transactions-history-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+.transactions-history-card__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.transactions-history-card__info {
+    margin-bottom: 15px;
+}
+
+.transactions-history-card__info-item {
+    margin-bottom: 8px;
+    color: #333;
+}
+

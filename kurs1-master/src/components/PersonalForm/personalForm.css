@@ -1,0 +1,38 @@
+.personal-content__form-title {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.personal-content__form-value {
+    font-size: 14px;
+
+}
+
+.personal-content__form {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+    border-bottom: 1px solid rgb(235, 235, 235);
+    gap: 24px;
+}
+
+.personal-content__top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.personal-content-info {
+    flex: 1;
+}
+
+.personal-content__form-btn {
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.personal-content__form-desc {
+    font-size: 14px;
+}

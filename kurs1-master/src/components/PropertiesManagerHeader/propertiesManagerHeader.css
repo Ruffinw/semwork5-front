@@ -1,0 +1,25 @@
+.properties-manager-header {
+    padding: 20px;
+}
+
+.properties-manager-header__breadcrumbs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.properties-manager-header__breadcrumb {
+    cursor: pointer;
+}
+
+.properties-manager-header__breadcrumb--active {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.properties-manager-header__title {
+    font-size: 28px;
+    font-weight: bold;
+}
+

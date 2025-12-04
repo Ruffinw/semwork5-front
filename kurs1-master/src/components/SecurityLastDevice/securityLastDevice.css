@@ -1,0 +1,34 @@
+.last-device {
+    display: flex;
+    flex-direction: row;
+    padding: 24px 0;
+    border-bottom: 1px solid #EBEBEB;
+    justify-content: space-between;
+}
+
+.last-device__title {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.last-device__date {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+
+.last-device__btn {
+    color: #008489;
+}
+
+.last-device__btn:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.last-device__wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}

@@ -1,0 +1,97 @@
+.line--gray {
+    background: #EBEBEB;
+    opacity: 0.1;
+}
+
+.max-height {
+    height: 100%;
+}
+
+.hr-m--gray {
+    background: #EBEBEB;
+    opacity: 0.1;
+    margin: 40px 0;
+}
+
+.App {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.App > *:nth-child(2) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+
+.dot {
+    display: flex;
+    justify-content: center;
+}
+
+.dot::before {
+    content: '·';
+    color: #717171;
+    font-size: 14px;
+}
+
+.default-padding {
+    max-width: 1440px;
+    margin: auto;
+    width: 100%;
+}
+
+@media screen and (max-width: 1440px) {
+    .default-padding {
+        padding: 0 80px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .default-padding {
+        padding: 0 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .default-padding {
+        padding: 0 20px;
+    }
+}
+
+.ui-error {
+    color: red;
+    font-size: 14px;
+}
+
+.socialMedia-ico {
+    width: 18px;
+    height: 18px;
+}
+
+.close-ico {
+    width: 16px;
+    height: 16px;
+    z-index: 2;
+}
+
+.profile-page__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+body::-webkit-scrollbar {
+    background: #ddd;
+    width: 10px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #666;
+}

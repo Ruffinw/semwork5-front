@@ -1,0 +1,25 @@
+.transactions-header {
+    padding: 20px;
+}
+
+.transactions-header__breadcrumbs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.transactions-header__breadcrumb {
+    cursor: pointer;
+}
+
+.transactions-header__breadcrumb--active {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.transactions-header__title {
+    font-size: 28px;
+    font-weight: bold;
+}
+

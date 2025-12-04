@@ -1,0 +1,204 @@
+.hotels-choose__date-start,
+.properties-choose__date-start {
+    border-right: #C0C0C0 1px solid;
+}
+
+.hotels-choose__date-button,
+.properties-choose__date-button {
+    font-size: 14px;
+    flex: 1;
+    min-width: 263px;
+    padding: 14px 18px;
+    background: #F7F7F7;
+    border: 2px solid #EBEBEB;
+    border-radius: 12px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.hotels-choose__date-button:hover,
+.properties-choose__date-button:hover {
+    border-color: #E61E4D;
+    background: #FFF5F7;
+}
+
+.hotels-choose__date-label,
+.properties-choose__date-label {
+    font-size: 15px;
+    color: #222222;
+    font-weight: 500;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+}
+
+.booking-date {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.booking-date__label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222222;
+    margin-bottom: 4px;
+}
+
+.booking-date__input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.booking-date__input {
+    width: 100%;
+    padding: 14px 48px 14px 18px;
+    border: 2px solid #EBEBEB;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #222222;
+    background: #F7F7F7;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+
+.booking-date__input:hover {
+    border-color: #E61E4D;
+    background: #FFF5F7;
+}
+
+.booking-date__input:focus {
+    outline: none;
+    border-color: #E61E4D;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(230, 30, 77, 0.1);
+}
+
+.booking-date__input::placeholder {
+    color: #717171;
+    font-weight: 400;
+}
+
+.booking-date__icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #717171;
+    pointer-events: none;
+}
+
+.booking-date__input:hover + .booking-date__icon,
+.booking-date__input:focus + .booking-date__icon {
+    color: #E61E4D;
+}
+
+/* Стили для календаря */
+.booking-date__popper {
+    z-index: 9999 !important;
+}
+
+.booking-date__calendar .react-datepicker {
+    border: 1px solid #EBEBEB;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    font-family: Circular, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+}
+
+.booking-date__calendar .react-datepicker__header {
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 16px 0;
+}
+
+.booking-date__calendar .react-datepicker__current-month {
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.booking-date__calendar .react-datepicker__day-names {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 8px;
+}
+
+.booking-date__calendar .react-datepicker__day-name {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+    font-size: 13px;
+    width: 36px;
+    line-height: 36px;
+    margin: 0;
+}
+
+.booking-date__calendar .react-datepicker__month {
+    padding: 8px;
+    margin: 0;
+}
+
+.booking-date__calendar .react-datepicker__week {
+    display: flex;
+    justify-content: space-around;
+}
+
+.booking-date__calendar .react-datepicker__day {
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+    border-radius: 8px;
+    margin: 2px;
+    color: #222222;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.booking-date__calendar .react-datepicker__day:hover {
+    background: #FFF5F7;
+    border-radius: 8px;
+}
+
+.booking-date__calendar .react-datepicker__day--selected,
+.booking-date__calendar .react-datepicker__day--in-range {
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    color: white;
+    font-weight: 600;
+}
+
+.booking-date__calendar .react-datepicker__day--in-selecting-range {
+    background: #FFF5F7;
+    color: #222222;
+}
+
+.booking-date__calendar .react-datepicker__day--in-range:not(.react-datepicker__day--selected) {
+    background: #FFF5F7;
+    color: #222222;
+}
+
+.booking-date__calendar .react-datepicker__day--disabled {
+    color: #DDDDDD;
+    cursor: not-allowed;
+}
+
+.booking-date__calendar .react-datepicker__day--keyboard-selected {
+    background: #FFF5F7;
+    color: #222222;
+}
+
+.booking-date__calendar .react-datepicker__navigation {
+    top: 16px;
+}
+
+.booking-date__calendar .react-datepicker__navigation-icon::before {
+    border-color: white;
+    border-width: 2px 2px 0 0;
+}
+
+.booking-date__calendar .react-datepicker__navigation:hover *::before {
+    border-color: rgba(255, 255, 255, 0.8);
+}

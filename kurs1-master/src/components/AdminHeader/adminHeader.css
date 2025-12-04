@@ -1,0 +1,25 @@
+.admin-header {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    gap: 8px;
+}
+
+.admin-header__title {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.admin-header__breadcrumbs {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+.admin-header__breadcrumb--active:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}

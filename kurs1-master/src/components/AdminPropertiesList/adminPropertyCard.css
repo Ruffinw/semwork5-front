@@ -1,0 +1,46 @@
+.admin-property-card {
+    display: flex;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 6px 16px;
+    border-radius: 12px;
+    width: 330px;
+    padding: 16px;
+    min-height: 156px;
+    cursor: pointer;
+    gap: 16px;
+}
+
+.admin-property-card__title {
+    font-size: 20px;
+}
+
+.admin-property-card__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.admin-property-card__content-item {
+    font-size: 16px;
+}
+
+.admin-property-card__actions {
+    margin-top: auto;
+}
+
+.admin-property-card__btn {
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%),
+    linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    border-radius: 8px;
+    font-size: 14px;
+    padding: 12px 16px;
+    cursor: pointer;
+    color: white;
+    border: none;
+    width: 100%;
+}
+
+.admin-property-card__btn:hover {
+    opacity: 0.9;
+}
+

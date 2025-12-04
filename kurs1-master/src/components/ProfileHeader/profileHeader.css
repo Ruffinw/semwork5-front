@@ -1,0 +1,11 @@
+.profile-header{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 80px;
+}
+
+.profile-header__title {
+    font-weight: 600;
+    font-size: 32px;
+}

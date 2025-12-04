@@ -1,0 +1,44 @@
+.ui-checkbox {
+    display: none;
+}
+
+.ui-checkbox + label {
+    position: relative;
+    padding-left: 30px;
+    height: 1.5em;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+}
+.ui-checkbox + label:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1.4em;
+    height: 1.4em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+.ui-checkbox:checked + label::before {
+    border-color: #00b50e;
+    background-image: url('../../../assets/checked.png');
+    background-size: contain;
+}
+.ui-checkbox:not(:disabled):not(:checked) + label:hover::before {
+    border-color: #00b50e;
+}
+.ui-checkbox:focus + label::before {
+    box-shadow: 0 0 3px 3px rgba(0, 215, 6, 0.4);
+}
+.ui-checkbox:not(:disabled) + label:active::before {
+    box-shadow: 0 0 3px 3px rgba(0, 215, 6, 0.4);
+}
+.ui-checkbox:disabled + label {
+    color: #aaa;
+    cursor: not-allowed;
+}
+.ui-checkbox:disabled + label::before {
+    border-color: #ccc;
+}

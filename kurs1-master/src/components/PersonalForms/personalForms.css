@@ -1,0 +1,59 @@
+.name-forms {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.personal-form-input {
+    box-shadow: inset 0 0 0 1px #B0B0B0;
+    border-radius: 8px;
+    padding: 10px;
+    flex: 1;
+}
+
+.personal-form-input__label {
+    font-size: 12px;
+    font-weight: 400;
+    color: #6A6A6A;
+}
+
+.personal-form__load-button {
+    background-color: black;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.document-forms {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.personal-form-button--n {
+    background-color: black;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.personal-form-button {
+    background-color: black;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.personal-form-input__input {
+    width: 100%;
+}
+
+.address-forms {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 12px;
+}

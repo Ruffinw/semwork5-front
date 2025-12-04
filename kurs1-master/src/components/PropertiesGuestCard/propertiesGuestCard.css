@@ -1,0 +1,24 @@
+.properties-guest-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.properties-guest-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.properties-guest-card__title {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.properties-guest-card__desc {
+    font-size: 14px;
+    color: #666;
+}
+

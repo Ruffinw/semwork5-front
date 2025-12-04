@@ -1,0 +1,185 @@
+.properties-booking {
+    background: #FFFFFF;
+    border: 1px solid #EBEBEB;
+    border-radius: 16px;
+    padding: 28px;
+    position: sticky;
+    top: 100px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+    flex-shrink: 0;
+}
+
+.properties-booking__price-section {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #EBEBEB;
+}
+
+.properties-booking__price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.properties-booking__price-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #222222;
+    letter-spacing: -0.5px;
+}
+
+.properties-booking__price-period {
+    font-size: 16px;
+    color: #717171;
+    font-weight: 500;
+}
+
+.properties-booking__price-per-meter {
+    font-size: 14px;
+    color: #717171;
+    margin-bottom: 12px;
+}
+
+.properties-booking__transaction-type {
+    display: inline-block;
+    padding: 6px 14px;
+    background: #F7F7F7;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #222222;
+}
+
+.properties-choose {
+    margin-bottom: 20px;
+}
+
+.properties-choose__date {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.properties-choose__date-start {
+    margin-bottom: 0;
+}
+
+.properties-booking__sale-info {
+    padding: 20px;
+    background: #F7F7F7;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.properties-booking__sale-text {
+    font-size: 14px;
+    color: #222222;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 400;
+}
+
+.properties-booking__error {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px;
+    background: #FFF5F5;
+    border: 1px solid #FFB3B3;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.properties-booking__error img {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.properties-booking__error-text {
+    font-size: 13px;
+    color: #C13515;
+    margin: 0;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.properties-booking__submit {
+    width: 100%;
+    padding: 16px 24px;
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(230, 30, 77, 0.25);
+}
+
+.properties-booking__submit:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(230, 30, 77, 0.35);
+}
+
+.properties-booking__submit:active {
+    transform: translateY(0);
+}
+
+.properties-booking__submit:disabled {
+    background: #DDDDDD;
+    color: #717171;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    opacity: 0.6;
+}
+
+/* Стили для компонента BookingDate внутри PropertiesBooking */
+.properties-choose__date .hotels-choose__date-button {
+    padding: 12px 16px;
+    background: #F7F7F7;
+    border: 1px solid #EBEBEB;
+    border-radius: 10px;
+    transition: all 0.2s;
+    cursor: pointer;
+    min-width: 100%;
+}
+
+.properties-choose__date .hotels-choose__date-button:hover {
+    border-color: #E61E4D;
+    background: #FFF5F7;
+}
+
+.properties-choose__date .hotels-choose__date-label {
+    font-size: 14px;
+    color: #222222;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    .properties-booking {
+        position: static;
+        max-width: 100%;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .properties-booking {
+        padding: 24px;
+    }
+    
+    .properties-booking__price-value {
+        font-size: 28px;
+    }
+    
+    .properties-booking__submit {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+}

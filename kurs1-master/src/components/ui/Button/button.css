@@ -1,0 +1,36 @@
+.ui-btn {
+    max-width: 400px;
+    width: 100%;
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    height: 48px;
+    padding: 12px 24px;
+    cursor: pointer;
+    color: white;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ui-btn:hover {
+    background: linear-gradient(to right, #D70466 0%, #E31C5F 50%, #E61E4D 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.ui-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ui-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}

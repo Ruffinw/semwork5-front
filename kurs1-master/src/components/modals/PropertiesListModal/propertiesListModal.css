@@ -1,0 +1,38 @@
+.properties-list-modal {
+    padding: 20px;
+}
+
+.properties-list-modal__section {
+    margin-bottom: 25px;
+}
+
+.properties-list-modal__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.properties-list-modal__item {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.properties-list-modal__actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.properties-list-modal__btn {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.properties-list-modal__btn:hover {
+    background: #0056b3;
+}
+

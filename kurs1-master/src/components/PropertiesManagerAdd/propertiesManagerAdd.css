@@ -1,0 +1,57 @@
+.properties-manager-add {
+    padding: 20px;
+}
+
+.properties-manager-add__title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.properties-manager-add__forms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.properties-manager-add__btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: none;
+    outline: none;
+}
+
+.properties-manager-add__btn:hover {
+    background: linear-gradient(to right, #D70466 0%, #E31C5F 50%, #E61E4D 100%);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.properties-manager-add__btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.properties-manager-add__checkboxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.properties-manager-add__actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+

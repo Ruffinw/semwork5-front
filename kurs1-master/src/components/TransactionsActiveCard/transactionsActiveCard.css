@@ -1,0 +1,40 @@
+.transactions-active-card {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+}
+
+.transactions-active-card__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.transactions-active-card__info {
+    margin-bottom: 15px;
+}
+
+.transactions-active-card__info-item {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.transactions-active-card__actions {
+    display: flex;
+    gap: 10px;
+}
+
+.transactions-active-card__more-btn {
+    padding: 8px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.transactions-active-card__more-btn:hover {
+    background: #0056b3;
+}
+

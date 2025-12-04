@@ -1,0 +1,38 @@
+.properties-book-modal {
+    padding: 20px;
+}
+
+.properties-book-modal__title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.properties-book-modal__info {
+    margin-bottom: 20px;
+}
+
+.properties-book-modal__info-item {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.properties-book-modal__actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.properties-book-modal__btn {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.properties-book-modal__btn:hover {
+    background: #0056b3;
+}
+

@@ -1,0 +1,33 @@
+.fb-card {
+    display: flex;
+    flex-direction: column;
+    max-width: 457px;
+    gap: 8px;
+}
+
+.fb-card__estimation {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+}
+
+.fb-card__btn {
+    cursor: pointer;
+}
+
+.fb-card__admin-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.fb-card__header {
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+}
+
+.fb-card__avatar {
+    border-radius: 50%;
+}

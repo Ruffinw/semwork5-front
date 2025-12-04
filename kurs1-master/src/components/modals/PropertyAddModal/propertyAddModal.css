@@ -1,0 +1,62 @@
+.property-add-modal {
+    padding: 20px;
+}
+
+.property-add__start-screen,
+.property-add__end-screen {
+    padding: 40px;
+    text-align: center;
+}
+
+.property-add__start-screen-title,
+.property-add__end-screen-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.property-add__start-screen-desc,
+.property-add__end-screen-desc {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.property-add__start-screen-next-btn,
+.property-add__end-screen-next-btn {
+    padding: 12px 24px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.property-add__start-screen-next-btn:hover,
+.property-add__end-screen-next-btn:hover {
+    background: #0056b3;
+}
+
+.property-add__register {
+    padding: 20px;
+}
+
+.property-add__register-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.property-add__register-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.property-add__register-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+

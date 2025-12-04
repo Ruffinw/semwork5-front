@@ -1,0 +1,54 @@
+.personal-content {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+
+.personal-content__forms {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+}
+
+.personal-content__info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.personal-content__info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    border: 1px solid #DDDDDD;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.personal-content__info-item {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #DDDDDD;
+    gap: 16px;
+}
+
+.personal-content__info-item:last-child {
+    border: none;
+}
+
+.personal-content__ico-item {
+    width: 48px;
+    height: 48px;
+}
+
+.personal-content__info-title {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.personal-content__info-desc {
+    color: #6A6A6A;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
